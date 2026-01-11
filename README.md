@@ -1,4 +1,4 @@
-Simple math game where you add, substract, divide and multiply!
+A simple math game where you add, substract, divide and multiply!
 
 <img width="397" height="530" alt="python_2026-01-11_14-15-17" src="https://github.com/user-attachments/assets/53163804-5134-4459-81d3-c74d61058c79" />
 
